@@ -1,8 +1,8 @@
-# Lebimed
+# LEBIMED
 
 Clinic management software, in English and Arabic.
 
-Lebimed gives a clinic one place to run its day, from the first booking to the final payment. Every clinic has its own address, and its records are kept separate from every other clinic's.
+LEBIMED gives a clinic one place to run its day, from the first booking to the final payment. Every clinic has its own address, and its records are kept separate from every other clinic's.
 
 ## What it covers
 
@@ -13,4 +13,4 @@ Lebimed gives a clinic one place to run its day, from the first booking to the f
 - **Team:** employees, with roles and permissions that decide who sees what
 - **Analytics:** how the clinic is doing over time
 
-Lebimed is in active development.
+LEBIMED is in active development.
